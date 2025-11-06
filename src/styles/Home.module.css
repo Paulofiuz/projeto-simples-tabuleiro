@@ -122,6 +122,13 @@ a.secondary {
   }
 }
 
+.container {
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center; /* Centraliza verticalmente */
+  height: 100vh; /* Ocupa toda a altura da tela */
+  flex-direction: column; /* Empilha os Subdivisao verticalmente */
+}
 @media (prefers-color-scheme: dark) {
   .logo {
     filter: invert();
